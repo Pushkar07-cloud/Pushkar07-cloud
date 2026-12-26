@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="auto" viewBox="0 0 880 114">
+  <g transform="translate(1,1)">
+    <rect width="432" height="110" rx="2" fill="#060c08" stroke="#1f6f3b" stroke-width="1.2"/>
+    <path d="M0 12 L0 0 L12 0 M420 0 L432 0 L432 12 M0 98 L0 110 L12 110 M420 110 L432 110 L432 98" fill="none" stroke="#00FF41" stroke-width="1.8"/>
+    <text x="16" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700" fill="#00FF41">[EDU_01]</text>
+    <text x="82" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5" font-weight="700" fill="#e6edf3">2024 – 2028</text>
+    <rect x="330" y="13" width="88" height="20" rx="2" fill="#0b2414" stroke="#00FF41" stroke-opacity="0.55"/>
+    <text x="374" y="27" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" font-weight="700" fill="#00FF41">IN PROGRESS</text>
+    <line x1="16" y1="40" x2="416" y2="40" stroke="#00FF41" stroke-opacity="0.2"/>
+    <text x="16" y="61" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="700" fill="#c9f7d5">J.C. Bose Univ. of Science &amp; Tech, YMCA</text>
+    <text x="16" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#7ec896">B.Tech, Robotics &amp; Artificial Intelligence</text>
+    <text x="16" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.2" fill="#3fb950">modules: DSA (C++) · MERN · Robotics · n8n</text>
+  </g>
+  <g transform="translate(447,1)">
+    <rect width="432" height="110" rx="2" fill="#060c08" stroke="#1f6f3b" stroke-width="1.2"/>
+    <path d="M0 12 L0 0 L12 0 M420 0 L432 0 L432 12 M0 98 L0 110 L12 110 M420 110 L432 110 L432 98" fill="none" stroke="#00FF41" stroke-width="1.8"/>
+    <text x="16" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700" fill="#00FF41">[EDU_02]</text>
+    <text x="82" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5" font-weight="700" fill="#e6edf3">2022 – 2024</text>
+    <rect x="334" y="13" width="84" height="20" rx="2" fill="#0b2414" stroke="#238636"/>
+    <text x="376" y="27" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" font-weight="700" fill="#c9f7d5">COMPLETED</text>
+    <line x1="16" y1="40" x2="416" y2="40" stroke="#00FF41" stroke-opacity="0.2"/>
+    <text x="16" y="61" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="700" fill="#c9f7d5">St. Joseph's Convent School, Faridabad</text>
+    <text x="16" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#7ec896">Class XII (PCM) · Score: 92.2%</text>
+    <text x="16" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.2" fill="#3fb950">foundation: Physics · Math · Python</text>
+  </g>
+</svg>
