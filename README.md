@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/hero-terminal.svg?v=4" width="100%" alt="Pushkar Kataria — Terminal Banner" />
+  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/hero-terminal.svg?v=5" width="100%" alt="Pushkar Kataria — Terminal Banner" />
 </div>
 
 <br/>
