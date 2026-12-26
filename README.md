@@ -86,7 +86,7 @@
     <img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=Pushkar07-cloud&background=0D1117&border=00FF41&stroke=238636&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=E6EDF3&currStreakLabel=3FB950&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak" />
   </a>
   <a href="https://leetcode.com/u/Pushkar-DSA/">
-    <img height="168" src="https://leetcard.jacoblin.cool/Pushkar-DSA?theme=dark&font=JetBrains%20Mono&colors=0d1117,0d1117,00ff41,3fb950,8b949e,00ff41,3fb950,f85149" alt="LeetCode Stats" />
+    <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/leetcode-hud.svg" alt="LeetCode Stats" />
   </a>
 </div>
 
