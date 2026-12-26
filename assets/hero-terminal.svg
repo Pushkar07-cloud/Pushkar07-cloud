@@ -58,19 +58,19 @@
     <animate attributeName="opacity" values="0;0;0.45;0;0" keyTimes="0;0.62;0.63;0.645;1" dur="7.2s" repeatCount="indefinite"/>
   </text>
 
-  <!-- React Bits DecryptedText scramble frames (~25ms/frame lightning burst) -->
-  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">X9K#M4R T8P!Q2Z<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.0056;0.00570;1" dur="4.5s" repeatCount="indefinite"/></text>
-  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">7#Q2X9K M4!R8TP<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.00550;0.0056;0.0112;0.01130;1" dur="4.5s" repeatCount="indefinite"/></text>
-  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">P#8K4M2 K!T9R7A<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.01110;0.0112;0.0168;0.01690;1" dur="4.5s" repeatCount="indefinite"/></text>
-  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">PU7#K9R K2T#R!A<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.01670;0.0168;0.0224;0.02250;1" dur="4.5s" repeatCount="indefinite"/></text>
-  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">PUS#K@R K4TA#1A<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.02230;0.0224;0.028;0.02810;1" dur="4.5s" repeatCount="indefinite"/></text>
-  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">PUSH#AR KA7AR!A<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.02790;0.028;0.0336;0.03370;1" dur="4.5s" repeatCount="indefinite"/></text>
-  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">PUSHK#R KATAR1A<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.03350;0.0336;0.0392;0.03930;1" dur="4.5s" repeatCount="indefinite"/></text>
-  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">PUSHKAR KATAR!A<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.03910;0.0392;0.0448;0.04490;1" dur="4.5s" repeatCount="indefinite"/></text>
+  <!-- React Bits DecryptedText (discrete 60fps snap, ~16ms/frame, 3.0s loop) -->
+  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">X9K#M4R T8P!Q2Z<animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;0.0055" dur="3.0s" repeatCount="indefinite"/></text>
+  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">7#Q2X9K M4!R8TP<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.0055;0.011" dur="3.0s" repeatCount="indefinite"/></text>
+  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">P#8K4M2 K!T9R7A<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.011;0.0165" dur="3.0s" repeatCount="indefinite"/></text>
+  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">PU7#K9R K2T#R!A<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.0165;0.022" dur="3.0s" repeatCount="indefinite"/></text>
+  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">PUS#K@R K4TA#1A<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.022;0.0275" dur="3.0s" repeatCount="indefinite"/></text>
+  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">PUSH#AR KA7AR!A<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.0275;0.033" dur="3.0s" repeatCount="indefinite"/></text>
+  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">PUSHK#R KATAR1A<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.033;0.0385" dur="3.0s" repeatCount="indefinite"/></text>
+  <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#56d364" letter-spacing="3" opacity="0">PUSHKAR KATAR!A<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.0385;0.044" dur="3.0s" repeatCount="indefinite"/></text>
 
-  <!-- Final settled headline (~95% of 4.5s loop) -->
+  <!-- Final settled headline (~96% of 3.0s loop) -->
   <text x="80" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="800" fill="#00FF41" filter="url(#glow)" letter-spacing="3">PUSHKAR KATARIA
-    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.0448;0.04490;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" calcMode="discrete" values="0;1" keyTimes="0;0.044" dur="3.0s" repeatCount="indefinite"/>
   </text>
 
   <text x="80" y="157" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700" fill="#00FF41">$ whoami</text>
