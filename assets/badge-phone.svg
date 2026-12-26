@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="32" viewBox="0 0 110 32">
+  <rect x="0.75" y="0.75" width="108.5" height="30.5" rx="2" fill="#060e09" stroke="#1f6f3b" stroke-width="1.2"/>
+  <path d="M0.75 7.5 L0.75 0.75 L7.5 0.75 M102.5 31.25 L109.25 31.25 L109.25 24.5" fill="none" stroke="#00FF41" stroke-width="1.8"/>
+  <svg x="11" y="7" width="18" height="18" viewBox="0 0 24 24"><path fill="#00FF41" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.4 11.4 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+  <text x="69.5" y="20.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700" fill="#00FF41" letter-spacing="1.2">PHONE</text>
+</svg>
