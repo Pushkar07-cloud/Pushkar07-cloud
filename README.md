@@ -42,7 +42,7 @@
 
 <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/divider.svg" width="100%" alt="" />
 
-<pre><b>pushkar@matrix:~$</b> cat ~/capabilities.md</pre>
+<pre><b>pushkar@matrix:~$</b> cat ~/capabilities.hud</pre>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/capabilities.svg" width="100%" alt="Capabilities HUD" />
@@ -69,15 +69,21 @@
 | **`Ethiccraft-Quiz`** | `React` `Firebase` `Firestore` | Real-time multiplayer quiz platform | [`[SRC]`](https://github.com/Pushkar07-cloud/Ethiccraft-Quiz) · [`[V4]`](https://sankalp-quizv4.web.app) · [`[V3]`](https://ethiccraft-quiz-v3.web.app) |
 | **`RailETA`** | `React` `TypeScript` `Vite` | Indian Railways ETA &amp; route timeline UI | [`[SRC]`](https://github.com/Pushkar07-cloud/RailETA) · [`[LIVE]`](https://techtrack-prototype.vercel.app) |
 
-<pre><b>pushkar@matrix:~$</b> tree ~/education</pre>
+<pre><b>pushkar@matrix:~$</b> cat ~/education.hud</pre>
 
-```text
-~/education
-├── J.C. Bose University of Science & Technology, YMCA   2024 – 2028
-│   └── B.Tech, Robotics & Artificial Intelligence · DSA (C++), MERN, Robotics & n8n
-└── St. Joseph's Convent School, Faridabad               2022 – 2024
-    └── Class XII (PCM) · 92.2% · Python
-```
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/education-hud.svg" width="100%" alt="Education HUD" />
+</div>
+
+<br/>
+
+<pre><b>pushkar@matrix:~$</b> dmesg | tail -n 4</pre>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/system-log.svg" width="100%" alt="System Log HUD" />
+</div>
+
+<br/>
 
 <pre><b>pushkar@matrix:~$</b> tail -n 2 /var/log/telemetry.log</pre>
 
@@ -90,6 +96,8 @@
   </a>
 </div>
 
-<img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/divider.svg" width="100%" alt="" />
+<br/>
 
-<pre><b>pushkar@matrix:~$</b> █</pre>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/footer-terminal.svg" width="100%" alt="Terminal Footer" />
+</div>
