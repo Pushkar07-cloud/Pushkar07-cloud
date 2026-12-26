@@ -1,26 +1,35 @@
 ```yaml
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ pushkar07-cloud@github ────────────────────────────────
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . OS: ........................................... macOS
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Uptime: ................... 2 years, 3 months, 5 days
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⡷⣤⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Role: .................... Aspiring Software Engineer
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡴⠛⠁⢸⡇⠀⠈⠉⠛⠶⢦⣤⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . University: ............. J.C. Bose Univ., YMCA ('28)
-⠀⠀⠀⠀⠀⠀⠀⣠⡴⠟⠉⠀⠀⠀⢸⡇⠀⠀⠀⠀⠀⠀⠀⠉⠙⠛⠶⢦⣤⣀⠀⠀⠀⠀ │ . Degree: ........................ B.Tech Robotics & AI
-⠀⠀⠀⠀⣠⡴⠟⠉⠀⠀⠀⠀⠀⠀⢸⡗⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡠⠖⣿⠀⠀⠀⠀ │ . Location: ................. Faridabad, Haryana, India
-⠀⠀⠀⠈⡏⠙⠲⠦⣄⣀⣠⣤⣤⣤⣼⣧⣤⣤⣤⣤⣄⣀⣀⢀⣠⠖⠉⠀⠀⣿⠀⠀⠀⠀ │ .
-⠀⠀⠀⠀⣇⣴⠶⠛⠋⠋⠉⠑⠒⠤⢼⣇⠀⠀⠀⠀⢈⡩⠟⠛⠛⠶⣦⣄⣀⣿⠀⠀⠀⠀ │ . Languages.Prog: ................. C++, Python, TS, JS
-⠀⠀⢀⣾⡏⠀⠀⠀⠀⠀⠀⠈⠀⠀⣸⡇⣉⣑⡲⡶⠉⠀⠀⠀⠀⠀⠀⠘⠿⣿⡄⠀⠀⠀ │ . Languages.Web: ................. HTML, CSS, SQL, Bash
-⠀⠀⠈⣧⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⡇⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⢻⡄⠀⠀ │ . Stack: ............... MERN, PyTorch, ESP32, Firebase
-⠀⠀⠀⠙⡧⢄⠀⠀⠀⠀⠀⠀⠀⣠⣾⠿⣭⣍⣀⡏⠀⠀⡀⠀⠀⠀⠀⠀⠀⣿⠜⠀⠀⠀ │ . Automation: ...................... n8n & AI Workflows
-⠀⠀⠀⠀⡇⠀⠉⠒⠠⠤⣠⣴⠛⠁⠀⠀⠀⠈⠉⡟⠲⠦⣤⣀⣠⣀⡠⠔⠚⣿⠀⠀⠀⠀ │ .
-⠀⠀⠀⠀⡇⠀⠀⣠⡴⠛⠁⠀⠉⠈⠁⠓⠐⠒⠒⡗⠒⠂⠉⠉⠙⠛⠶⢦⣤⣿⡀⠀⠀⠀ │ - Contact ─────────────────────────────────────────────
-⠀⠀⠀⢀⣧⡴⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠄⡇⠀⠀⠀⠀⠀⠀⣀⣴⠞⠛⠁⠀⠀⠀ │ . LinkedIn: ........... linkedin.com/in/pushkar-kataria
-⠀⠀⠀⠈⠛⠙⠒⠦⢤⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⣀⣴⠞⠋⠀⠀⠀⠀⠀⠀⠀ │ . LeetCode: ................ leetcode.com/u/Pushkar-DSA
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠑⠒⠤⢄⣀⠀⠀⠈⡇⢀⣤⠞⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Email: ................... pushkarkataria07@gmail.com
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠑⠲⠟⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ .
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ - Stats ───────────────────────────────────────────────
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . GitHub Repos: ............ 8 public (836 contribs/yr)
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . LeetCode Solved: ................ 93 (59E / 30M / 4H)
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ pushkar07-cloud@github ────────────────────────────────
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⣴⢶⢶⣤⣤⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . OS: ........................................... macOS
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⡿⣯⣻⣪⢷⢫⣊⠪⡵⡭⣳⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Uptime: ................... 2 years, 3 months, 5 days
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡾⣯⣿⣵⣿⣾⣮⣫⣱⣟⣞⢞⢾⣽⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Role: .................... Aspiring Software Engineer
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣟⣼⡿⠉⠉⠉⠙⠛⠻⠿⢿⠿⣷⣿⡾⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . University: ............. J.C. Bose Univ., YMCA ('28)
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⣿⡿⡢⠀⠀⠀⠀⠀⠀⠀⠀⠉⣜⢿⣟⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Degree: ........................ B.Tech Robotics & AI
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⢹⣒⣿⣿⣿⣶⣦⢀⣤⣶⣶⣷⣾⢯⡯⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Location: ................. Faridabad, Haryana, India
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⢳⢴⣿⣿⣿⣢⢿⣾⣿⣉⣿⣿⣿⣼⡼⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ .
+⠀⠀⠀⠀⠀⠀⠀⠀⠠⣯⢹⡥⠉⠋⠋⡿⡟⠹⣟⣿⠻⠻⢟⣽⡗⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Languages.Prog: ................. C++, Python, TS, JS
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣸⡅⠀⠀⢰⣶⣶⢾⣿⣽⡆⢎⢻⣽⢷⣟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Languages.Web: ................. HTML, CSS, SQL, Bash
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡟⣷⠀⡠⢜⣛⣛⣻⣟⣛⡳⣭⣳⣿⢽⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Stack: ............... MERN, PyTorch, ESP32, Firebase
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡹⡅⢻⣿⣝⠛⡉⣿⣿⡎⢐⣟⣷⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Automation: ...................... n8n & AI Workflows
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠰⢷⡁⣊⣾⣿⣿⣁⡰⢺⣺⣿⡞⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ .
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⢿⣦⣬⣬⣭⣿⣷⣾⡿⣯⣳⣤⣄⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀ │ - Contact ─────────────────────────────────────────────
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠮⡀⣰⣏⣯⢟⣿⡿⣿⡿⣟⣷⡿⣻⣿⢳⣽⣻⡽⣷⣦⣴⣤⣀⣤⡀⠀ │ . LinkedIn: ........... linkedin.com/in/pushkar-kataria
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⣖⠽⣽⡏⠈⢗⣼⣯⣷⣿⣿⡟⣼⣿⡳⣟⣞⣾⡽⣗⣷⣻⣞⣯⡿⣻⢷ │ . LeetCode: ................ leetcode.com/u/Pushkar-DSA
+⠀⠀⠀⠀⢀⣀⣀⣀⢀⢎⢇⣿⡇⡌⡆⠀⠉⠋⠉⣡⣾⣿⣳⢿⢽⣳⢯⣻⣽⣳⣯⣯⡷⣟⣿⣻ │ . Email: ................... pushkarkataria07@gmail.com
+⠀⡀⣠⣲⣽⢾⣳⡽⡝⣎⢮⣺⣿⢷⢳⠐⠔⣀⣴⣿⣟⣷⣻⢽⡯⣟⣯⡿⣞⣷⢷⡷⣟⣯⡷⣟ │ .
+⢿⣻⣯⢷⣟⣯⣟⢮⡳⣱⣑⡾⣿⣎⠘⣡⣾⣿⢿⡽⣞⢷⣻⡯⣿⢽⣺⣯⢿⡽⣯⣟⣯⡷⣟⣿ │ - Stats ───────────────────────────────────────────────
+⣯⣷⣻⣽⣻⢾⣝⢷⡹⣝⡷⣿⢽⢿⣦⣿⣿⢾⢯⡿⣽⢯⡷⣿⣽⣻⣗⣿⢽⣻⢷⣯⢷⣟⣯⣷ │ . GitHub Repos: ............ 8 public (836 contribs/yr)
+⣷⢯⣷⢿⡽⣯⢯⣗⡯⣷⣻⣯⢿⣻⡿⣿⢯⡯⣿⣽⣻⡯⣿⣳⣟⣾⣳⣟⣿⢽⣟⣾⢿⡽⣗⣿ │ . LeetCode Solved: ................ 93 (59E / 30M / 4H)
 ```
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/pushkar-kataria/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://leetcode.com/u/Pushkar-DSA/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pushkarkataria07@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Gmail" /></a>&nbsp;
+  <a href="https://ymca-pyq.pages.dev/"><img src="https://img.shields.io/badge/ExamShelf-0d1117?style=flat-square&logo=cloudflarepages&logoColor=F38020" alt="ExamShelf" /></a>
+</div>
+
+---
 
 ### What I Build
 
@@ -47,15 +56,16 @@
   </tr>
 </table>
 
-```text
-~/projects  (6 featured)
-├── ExamShelf                 Web      1,740 YMCA B.Tech PYQs · ymca-pyq.pages.dev
-├── AI-Vision-Smart-Dustbin   Edge AI  ESP32-CAM + Edge Impulse + PyTorch MobileNetV2
-├── StockXit-WebApp           Web      B2B inventory lifecycle app · stockxit.vercel.app
-├── DSA-CPP                   DSA      93 LeetCode & CodeChef C++ solutions (783 commits)
-├── Ethiccraft-Quiz           Web      Real-time Firebase quiz · sankalp-quizv4.web.app
-└── RailETA                   Web      Indian Railways ETA UI · techtrack-prototype.vercel.app
-```
+### Featured Projects
+
+| Project | Stack | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **`ExamShelf`** | React 19 · Vite · Python | 1,740 YMCA B.Tech PYQs, offline PWA | [Repo](https://github.com/Pushkar07-cloud/ExamShelf) · [Live](https://ymca-pyq.pages.dev/) |
+| **`AI-Vision-Smart-Dustbin`** | Edge Impulse · ESP32-CAM · PyTorch | Standalone on-device waste sorter + CV dashboard | [Repo](https://github.com/Pushkar07-cloud/AI-Vision-Smart-Dustbin) |
+| **`StockXit-WebApp`** | React · TypeScript · Tailwind | B2B inventory lifecycle &amp; liquidation marketplace | [Repo](https://github.com/Pushkar07-cloud/StockXit-WebApp) · [Live](https://stockxit.vercel.app) |
+| **`DSA-CPP`** | C++ · LeetHub | 93 LeetCode &amp; CodeChef solutions (783 commits) | [Repo](https://github.com/Pushkar07-cloud/DSA-CPP) · [LeetCode](https://leetcode.com/u/Pushkar-DSA/) |
+| **`Ethiccraft-Quiz`** | React · Firebase · Firestore | Real-time multiplayer quiz platform | [Repo](https://github.com/Pushkar07-cloud/Ethiccraft-Quiz) · [v4](https://sankalp-quizv4.web.app) · [v3](https://ethiccraft-quiz-v3.web.app) |
+| **`RailETA`** | React · TypeScript · Vite | Indian Railways train search &amp; route timeline UI | [Repo](https://github.com/Pushkar07-cloud/RailETA) · [Live](https://techtrack-prototype.vercel.app) |
 
 ```text
 ~/education
@@ -74,13 +84,4 @@
   <a href="https://leetcode.com/u/Pushkar-DSA/">
     <img height="170" src="https://leetcard.jacoblin.cool/Pushkar-DSA?theme=dark&font=JetBrains%20Mono" alt="LeetCode Stats" />
   </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/pushkar-kataria/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/Pushkar-DSA/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="mailto:pushkarkataria07@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://ymca-pyq.pages.dev/"><img src="https://img.shields.io/badge/ExamShelf-18181B?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="ExamShelf" /></a>
 </div>
