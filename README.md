@@ -19,7 +19,7 @@
 ```yaml
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ pushkar@matrix ~ ────────────────────────────────────
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡠⠤⠒⠂⠤⠤⠤⡀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . OS: ......................................... macOS
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠔⠉⠁⠀⠀⠀⠀⠐⠤⡀⠀⠀⠉⢢⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Uptime: ................. 2 years, 3 months, 5 days
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠔⠉⠁⠀⠀⠀⠀⠐⠤⡀⠀⠀⠉⢢⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Uptime: ................. 2 years, 3 months, 4 days
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡔⠁⢀⡠⣀⢀⡀⡀⡀⠤⡈⡈⠀⠊⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Role: .................. Aspiring Software Engineer
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⢃⣼⢾⣻⣾⣿⣿⣾⣾⣞⣮⡮⣖⣔⢔⠀⠣⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . University: ........... J.C. Bose Univ., YMCA ('28)
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠓⢪⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣺⢧⡣⠀⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Degree: ...................... B.Tech Robotics & AI
@@ -36,7 +36,7 @@
 ⠀⠀⠀⠀⠀⠀⠀⡀⠄⢂⠡⠡⠁⢕⡕⣳⡣⣗⡵⣕⡦⣧⢷⡽⢊⢐⢀⠂⠅⠡⢁⢂⢐⠠⢁⠂⡡⠨⠈⠄ │ . Email: ................. pushkarkataria07@gmail.com
 ⠀⠀⠀⠀⠠⠐⡐⠠⠨⢀⠂⢅⠡⢱⢽⡰⣫⡷⣝⣗⡿⣽⠋⡂⢂⢐⠠⠨⠈⠌⡀⡂⡐⢐⠐⡐⠠⠨⢈⠐ │ .
 ⢐⠐⠠⡁⠅⠡⠠⠡⠨⠐⠨⢐⠐⠨⡿⣯⣞⣿⣷⢯⠛⡀⡂⢂⠡⠐⠠⠡⠨⢐⢀⢂⢐⠐⡐⠠⠡⠨⠐⡈ │ - Telemetry ─────────────────────────────────────────
-⠐⡈⡐⡀⢊⠨⠠⠡⠈⠌⠨⠐⠨⢀⠙⡷⣿⣽⠈⠄⢂⢂⢐⠐⠠⢁⠅⠌⡐⠠⠂⡐⡀⡂⢂⠡⠨⠠⢁⠐ │ . GitHub Repos: .......... 8 public (836 contribs/yr)
+⠐⡈⡐⡀⢊⠨⠠⠡⠈⠌⠨⠐⠨⢀⠙⡷⣿⣽⠈⠄⢂⢂⢐⠐⠠⢁⠅⠌⡐⠠⠂⡐⡀⡂⢂⠡⠨⠠⢁⠐ │ . GitHub Repos: .......... 8 public (817 contribs/yr)
 ⢐⠐⡀⡂⠡⠐⡈⠄⠅⠡⠁⠅⡁⡂⢂⠌⣻⠕⢈⠐⡐⡀⠂⠌⠨⢀⠂⠡⠠⠡⠈⢄⠐⡀⡂⢂⠡⢈⢐⠈ │ . LeetCode Solved: .............. 93 (59E / 30M / 4H)
 ```
 
@@ -65,7 +65,7 @@
 | <img src="https://raw.githubusercontent.com/Pushkar07-cloud/ExamShelf/main/assets/examshelf-favicon.svg" width="16" height="16" valign="middle" alt="ExamShelf" /> **`ExamShelf`** | `React 19` `Vite` `Python` | 1,740 YMCA B.Tech PYQs, offline PWA | [`[SRC]`](https://github.com/Pushkar07-cloud/ExamShelf) · [`[LIVE]`](https://ymca-pyq.pages.dev/) |
 | **`AI-Vision-Smart-Dustbin`** | `Edge Impulse` `ESP32-CAM` `PyTorch` | Standalone waste sorter + CV dashboard | [`[SRC]`](https://github.com/Pushkar07-cloud/AI-Vision-Smart-Dustbin) |
 | **`StockXit-WebApp`** | `React` `TypeScript` `Tailwind` | B2B inventory lifecycle marketplace | [`[SRC]`](https://github.com/Pushkar07-cloud/StockXit-WebApp) · [`[LIVE]`](https://stockxit.vercel.app) |
-| **`DSA-CPP`** | `C++` `LeetHub` | 93 LeetCode &amp; CodeChef solutions (783 commits) | [`[SRC]`](https://github.com/Pushkar07-cloud/DSA-CPP) · [`[LC]`](https://leetcode.com/u/Pushkar-DSA/) |
+| **`DSA-CPP`** | `C++` `LeetHub` | 93 LeetCode &amp; CodeChef solutions (784 commits) | [`[SRC]`](https://github.com/Pushkar07-cloud/DSA-CPP) · [`[LC]`](https://leetcode.com/u/Pushkar-DSA/) |
 | **`Ethiccraft-Quiz`** | `React` `Firebase` `Firestore` | Real-time multiplayer quiz platform | [`[SRC]`](https://github.com/Pushkar07-cloud/Ethiccraft-Quiz) · [`[V4]`](https://sankalp-quizv4.web.app) · [`[V3]`](https://ethiccraft-quiz-v3.web.app) |
 | **`RailETA`** | `React` `TypeScript` `Vite` | Indian Railways ETA &amp; route timeline UI | [`[SRC]`](https://github.com/Pushkar07-cloud/RailETA) · [`[LIVE]`](https://techtrack-prototype.vercel.app) |
 
