@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/hero-terminal.svg?v=3" width="100%" alt="Pushkar Kataria — Terminal Banner" />
+  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/hero-terminal.svg?v=4" width="100%" alt="Pushkar Kataria — Terminal Banner" />
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/pushkar-kataria/"><img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/badge-linkedin.svg?v=3" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/Pushkar-DSA/"><img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/badge-leetcode.svg?v=3" alt="LeetCode" /></a>&nbsp;&nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pushkarkataria07@gmail.com"><img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/badge-gmail.svg?v=3" alt="Gmail" /></a>&nbsp;&nbsp;
-  <a href="https://wa.me/917683020213"><img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/badge-phone.svg?v=3" alt="Phone" /></a>&nbsp;&nbsp;
-  <a href="https://ymca-pyq.pages.dev/"><img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/badge-examshelf.svg?v=3" alt="ExamShelf" /></a>
+  <a href="https://www.linkedin.com/in/pushkar-kataria/"><img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/badge-linkedin.svg?v=4" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/Pushkar-DSA/"><img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/badge-leetcode.svg?v=4" alt="LeetCode" /></a>&nbsp;&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pushkarkataria07@gmail.com"><img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/badge-gmail.svg?v=4" alt="Gmail" /></a>&nbsp;&nbsp;
+  <a href="https://wa.me/917683020213"><img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/badge-phone.svg?v=4" alt="Phone" /></a>&nbsp;&nbsp;
+  <a href="https://ymca-pyq.pages.dev/"><img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/badge-examshelf.svg?v=4" alt="ExamShelf" /></a>
 </div>
 
 <br/>
 
-<pre><b>pushkar@matrix:~$</b> neofetch</pre>
+<pre><b>pushkar@matrix:~$</b> neofetch --ascii-art portrait.txt</pre>
 
 ```yaml
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ pushkar@matrix ~ ────────────────────────────────────
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ root@pushkar // info ────────────────────────────────────
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡠⠤⠒⠂⠤⠤⠤⡀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . OS: ......................................... macOS
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠔⠉⠁⠀⠀⠀⠀⠐⠤⡀⠀⠀⠉⢢⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Uptime: ................. 2 years, 3 months, 4 days
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡔⠁⢀⡠⣀⢀⡀⡀⡀⠤⡈⡈⠀⠊⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Role: .................. Aspiring Software Engineer
@@ -40,7 +40,7 @@
 ⢐⠐⡀⡂⠡⠐⡈⠄⠅⠡⠁⠅⡁⡂⢂⠌⣻⠕⢈⠐⡐⡀⠂⠌⠨⢀⠂⠡⠠⠡⠈⢄⠐⡀⡂⢂⠡⢈⢐⠈ │ . LeetCode Solved: .............. 93 (59E / 30M / 4H)
 ```
 
-<pre><b>pushkar@matrix:~$</b> ls ~/projects</pre>
+<pre><b>pushkar@matrix:~$</b> ls -lh ~/projects/</pre>
 
 | Project | Stack | Highlights | Access |
 | :--- | :--- | :--- | :--- |
@@ -53,8 +53,12 @@
 
 <br/>
 
+<img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/divider.svg?v=4" width="100%" alt="" />
+
+<br/>
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/education-hud.svg?v=3" width="100%" alt="Education" />
+  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/education-hud.svg?v=4" width="100%" alt="Education" />
 </div>
 
 <br/>
@@ -70,12 +74,12 @@
     <img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=Pushkar07-cloud&background=0D1117&border=238636&stroke=238636&ring=3FB950&fire=3FB950&currStreakNum=3FB950&sideNums=E6EDF3&currStreakLabel=7EE787&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak" />
   </a>
   <a href="https://leetcode.com/u/Pushkar-DSA/">
-    <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/leetcode-hud.svg?v=3" alt="LeetCode Stats" />
+    <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/leetcode-hud.svg?v=4" alt="LeetCode Stats" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/footer-terminal.svg?v=3" width="100%" alt="Footer" />
+  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/footer-terminal.svg?v=4" width="100%" alt="Footer" />
 </div>
