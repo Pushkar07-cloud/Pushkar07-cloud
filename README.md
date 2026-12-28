@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/hero-terminal.svg?v=8" width="100%" alt="Pushkar Kataria — Terminal Banner" />
+  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/hero-terminal.svg?v=9" width="100%" alt="Pushkar Kataria — Terminal Banner" />
 </div>
 
 <br/>
@@ -84,7 +84,7 @@
     <img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=Pushkar07-cloud&background=0D1117&border=238636&stroke=238636&ring=3FB950&fire=3FB950&currStreakNum=3FB950&sideNums=E6EDF3&currStreakLabel=7EE787&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak" />
   </a>
   <a href="https://leetcode.com/u/Pushkar-DSA/">
-    <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/leetcode-hud.svg?v=4" alt="LeetCode Stats" />
+    <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/leetcode-hud.svg?v=5" alt="LeetCode Stats" />
   </a>
 </div>
 
