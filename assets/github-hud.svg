@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="195" viewBox="0 0 432 195">
+  <defs>
+    <filter id="g" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="0.75" y="0.75" width="430.5" height="193.5" rx="3" fill="#060c08" stroke="#1f6f3b" stroke-width="1.3"/>
+  <path d="M0.75 14 L0.75 0.75 L14 0.75 M418 0.75 L431.25 0.75 L431.25 14 M0.75 181 L0.75 194.25 L14 194.25 M418 194.25 L431.25 194.25 L431.25 181" fill="none" stroke="#00FF41" stroke-width="1.8"/>
+
+  <!-- Header -->
+  <text x="18" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5" font-weight="700" fill="#00FF41" letter-spacing="0.8">GITHUB // Pushkar07-cloud</text>
+  <rect x="296" y="13" width="120" height="20" rx="2" fill="#0b2414" stroke="#00FF41" stroke-opacity="0.55"/>
+  <text id="gh-badge" x="356" y="27" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" font-weight="700" fill="#00FF41">5 LIVE APPS</text>
+  <line x1="18" y1="41" x2="414" y2="41" stroke="#00FF41" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Left big contribution stat -->
+  <text id="gh-contribs" x="18" y="92" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="44" font-weight="800" fill="#00FF41" filter="url(#g)">887</text>
+  <text x="18" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700" fill="#c9f7d5" letter-spacing="0.8">CONTRIBS / YEAR</text>
+  <text id="gh-repos" x="18" y="133" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#7ec896">8 public repositories</text>
+  <text x="18" y="150" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#7ec896">stack: JS/TS · C++ · PY</text>
+  <text x="18" y="176" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#3fb950">since 2024 · auto-synced</text>
+
+  <!-- Vertical separator -->
+  <line x1="196" y1="54" x2="196" y2="178" stroke="#00FF41" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- Right high-signal telemetry rows -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+    <!-- Row 1: All-time contributions -->
+    <rect x="214" y="57" width="3" height="29" rx="1" fill="#00FF41"/>
+    <text x="226" y="68" font-size="10" font-weight="700" fill="#3fb950" letter-spacing="0.6">ALL-TIME</text>
+    <text x="412" y="68" text-anchor="end" font-size="9.5" fill="#6e7681">since sep 2024</text>
+    <text x="226" y="86"><tspan id="gh-alltime" font-size="18" font-weight="800" fill="#e6edf3">897</tspan><tspan dx="6" font-size="10.5" fill="#7ec896">contributions</tspan></text>
+
+    <line x1="214" y1="96" x2="412" y2="96" stroke="#00FF41" stroke-opacity="0.12" stroke-width="1"/>
+
+    <!-- Row 2: Total public repo commits -->
+    <rect x="214" y="103" width="3" height="29" rx="1" fill="#d29922"/>
+    <text x="226" y="114" font-size="10" font-weight="700" fill="#d29922" letter-spacing="0.6">REPO COMMITS</text>
+    <text x="412" y="114" text-anchor="end" font-size="9.5" fill="#6e7681">public repos</text>
+    <text x="226" y="132"><tspan id="gh-commits" font-size="18" font-weight="800" fill="#e6edf3">942</tspan><tspan dx="6" font-size="10.5" fill="#7ec896">commits pushed</tspan></text>
+
+    <line x1="214" y1="142" x2="412" y2="142" stroke="#00FF41" stroke-opacity="0.12" stroke-width="1"/>
+
+    <!-- Row 3: Peak single day -->
+    <rect x="214" y="149" width="3" height="29" rx="1" fill="#3fb950"/>
+    <text x="226" y="160" font-size="10" font-weight="700" fill="#3fb950" letter-spacing="0.6">PEAK DAY</text>
+    <text id="gh-peak-date" x="412" y="160" text-anchor="end" font-size="9.5" fill="#6e7681">2026-07-19</text>
+    <text x="226" y="178"><tspan id="gh-peak" font-size="18" font-weight="800" fill="#e6edf3">157</tspan><tspan dx="6" font-size="10.5" fill="#7ec896">single-day high</tspan></text>
+  </g>
+</svg>
