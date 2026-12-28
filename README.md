@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/hero-terminal.svg?v=9" width="100%" alt="Pushkar Kataria — Terminal Banner" />
+  <img src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/hero-terminal.svg?v=10" width="100%" alt="Pushkar Kataria — Terminal Banner" />
 </div>
 
 <br/>
@@ -36,7 +36,7 @@
 ⠀⠀⠀⠀⠀⠀⠀⡀⠄⢂⠡⠡⠁⢕⡕⣳⡣⣗⡵⣕⡦⣧⢷⡽⢊⢐⢀⠂⠅⠡⢁⢂⢐⠠⢁⠂⡡⠨⠈⠄ │ . Email: ................. pushkarkataria07@gmail.com
 ⠀⠀⠀⠀⠠⠐⡐⠠⠨⢀⠂⢅⠡⢱⢽⡰⣫⡷⣝⣗⡿⣽⠋⡂⢂⢐⠠⠨⠈⠌⡀⡂⡐⢐⠐⡐⠠⠨⢈⠐ │ .
 ⢐⠐⠠⡁⠅⠡⠠⠡⠨⠐⠨⢐⠐⠨⡿⣯⣞⣿⣷⢯⠛⡀⡂⢂⠡⠐⠠⠡⠨⢐⢀⢂⢐⠐⡐⠠⠡⠨⠐⡈ │ - Telemetry ─────────────────────────────────────────
-⠐⡈⡐⡀⢊⠨⠠⠡⠈⠌⠨⠐⠨⢀⠙⡷⣿⣽⠈⠄⢂⢂⢐⠐⠠⢁⠅⠌⡐⠠⠂⡐⡀⡂⢂⠡⠨⠠⢁⠐ │ . GitHub Repos: .......... 8 public (885 contribs/yr)
+⠐⡈⡐⡀⢊⠨⠠⠡⠈⠌⠨⠐⠨⢀⠙⡷⣿⣽⠈⠄⢂⢂⢐⠐⠠⢁⠅⠌⡐⠠⠂⡐⡀⡂⢂⠡⠨⠠⢁⠐ │ . GitHub Repos: .......... 8 public (891 contribs/yr)
 ⢐⠐⡀⡂⠡⠐⡈⠄⠅⠡⠁⠅⡁⡂⢂⠌⣻⠕⢈⠐⡐⡀⠂⠌⠨⢀⠂⠡⠠⠡⠈⢄⠐⡀⡂⢂⠡⢈⢐⠈ │ . LeetCode Solved: .............. 94 (60E / 30M / 4H)
 ```
 
@@ -81,7 +81,7 @@
 
 <div align="center">
   <a href="https://github.com/Pushkar07-cloud">
-    <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/github-hud.svg?v=1" alt="GitHub Stats" />
+    <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/github-hud.svg?v=2" alt="GitHub Stats" />
   </a>
   <a href="https://leetcode.com/u/Pushkar-DSA/">
     <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/leetcode-hud.svg?v=5" alt="LeetCode Stats" />
