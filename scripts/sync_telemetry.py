@@ -126,8 +126,9 @@ def patch_file(path, fn):
         with open(path, "w", encoding="utf-8") as f:
             f.write(new)
         print(f"[updated] {path}")
-    else:
-        print(f"[unchanged] {path}")
+        return True
+    print(f"[unchanged] {path}")
+    return False
 
 
 def main():
@@ -211,11 +212,20 @@ def main():
             s = re.sub(r"\(\d+ commits\)", f"({gh['dsa_commits']} commits)", s)
         return s
 
-    patch_file("assets/hero-terminal.svg", upd_hero)
+    hero_changed = patch_file("assets/hero-terminal.svg", upd_hero)
     patch_file("assets/capabilities.svg", upd_cap)
-    patch_file("assets/leetcode-hud.svg", upd_lc)
+    lc_changed = patch_file("assets/leetcode-hud.svg", upd_lc)
     patch_file("assets/system-log.svg", upd_log)
-    patch_file("README.md", upd_readme)
+
+    def upd_readme_all(s):
+        s = upd_readme(s)
+        if hero_changed:
+            s = re.sub(r"(hero-terminal\.svg\?v=)(\d+)", lambda m: f"{m.group(1)}{int(m.group(2)) + 1}", s)
+        if lc_changed:
+            s = re.sub(r"(leetcode-hud\.svg\?v=)(\d+)", lambda m: f"{m.group(1)}{int(m.group(2)) + 1}", s)
+        return s
+
+    patch_file("README.md", upd_readme_all)
 
 
 if __name__ == "__main__":
