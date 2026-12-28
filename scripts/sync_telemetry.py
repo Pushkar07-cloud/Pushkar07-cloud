@@ -45,6 +45,7 @@ def get_github_stats():
         if months < 0:
             months += 12
             years -= 1
+        stats["created_year"] = created.year
         stats["uptime"] = f"{years} years, {months} months, {days} days"
     except Exception as e:
         print(f"[warn] github user fetch failed: {e}")
@@ -60,23 +61,51 @@ def get_github_stats():
 
     if TOKEN:
         try:
+            cur_year = datetime.date.today().year
+            start_year = stats.get("created_year", cur_year)
+            year_fragments = " ".join(
+                f'y{y}: contributionsCollection(from: "{y}-01-01T00:00:00Z", to: "{y}-12-31T23:59:59Z") {{ contributionCalendar {{ totalContributions }} }}'
+                for y in range(start_year, cur_year + 1)
+            )
             q = {
-                "query": f'query {{ user(login: "{GH_USER}") {{ contributionsCollection {{ contributionCalendar {{ totalContributions }} }} }} }}'
+                "query": (
+                    f'query {{ user(login: "{GH_USER}") {{ '
+                    'repositories(privacy: PUBLIC, isFork: false, first: 100) { '
+                    'nodes { homepageUrl defaultBranchRef { target { ... on Commit { history { totalCount } } } } } } '
+                    f'{year_fragments} '
+                    'contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } } '
+                    '} }'
+                )
             }
             g, _ = fetch_json(
                 "https://api.github.com/graphql",
                 data=q,
                 headers={**HEADERS_GH, "Content-Type": "application/json"},
             )
-            total = (
-                g.get("data", {})
-                .get("user", {})
-                .get("contributionsCollection", {})
-                .get("contributionCalendar", {})
-                .get("totalContributions")
-            )
+            u = g.get("data", {}).get("user", {})
+            cc = u.get("contributionsCollection", {}).get("contributionCalendar", {})
+            total = cc.get("totalContributions")
             if isinstance(total, int) and total > 0:
                 stats["contribs"] = total
+            all_time = 0
+            for y in range(start_year, cur_year + 1):
+                yt = u.get(f"y{y}", {}).get("contributionCalendar", {}).get("totalContributions")
+                if isinstance(yt, int):
+                    all_time += yt
+            if all_time > 0:
+                stats["all_time_contribs"] = all_time
+            days = [d for w in cc.get("weeks", []) for d in w.get("contributionDays", [])]
+            if days:
+                peak = max(days, key=lambda d: d["contributionCount"])
+                stats["peak_day_count"] = int(peak["contributionCount"])
+                stats["peak_day_date"] = peak["date"]
+            nodes = u.get("repositories", {}).get("nodes", [])
+            if nodes:
+                stats["public_commits"] = sum(
+                    ((n.get("defaultBranchRef") or {}).get("target") or {}).get("history", {}).get("totalCount", 0)
+                    for n in nodes
+                )
+                stats["live_apps"] = sum(1 for n in nodes if (n.get("homepageUrl") or "").strip())
         except Exception as e:
             print(f"[warn] github graphql contribs failed: {e}")
     return stats
@@ -212,8 +241,26 @@ def main():
             s = re.sub(r"\(\d+ commits\)", f"({gh['dsa_commits']} commits)", s)
         return s
 
+    def upd_gh_hud(s):
+        if "contribs" in gh:
+            s = re.sub(r'(id="gh-contribs"[^>]*>)\d+(</text>)', rf"\g<1>{gh['contribs']}\g<2>", s)
+        if "live_apps" in gh:
+            s = re.sub(r'(id="gh-badge"[^>]*>)\d+ LIVE APPS(</text>)', rf"\g<1>{gh['live_apps']} LIVE APPS\g<2>", s)
+        if "public_repos" in gh:
+            s = re.sub(r'(id="gh-repos"[^>]*>)\d+ public repositories(</text>)', rf"\g<1>{gh['public_repos']} public repositories\g<2>", s)
+        if "all_time_contribs" in gh:
+            s = re.sub(r'(id="gh-alltime"[^>]*>)\d+(</tspan>)', rf"\g<1>{gh['all_time_contribs']}\g<2>", s)
+        if "public_commits" in gh:
+            s = re.sub(r'(id="gh-commits"[^>]*>)\d+(</tspan>)', rf"\g<1>{gh['public_commits']}\g<2>", s)
+        if "peak_day_count" in gh:
+            s = re.sub(r'(id="gh-peak"[^>]*>)\d+(</tspan>)', rf"\g<1>{gh['peak_day_count']}\g<2>", s)
+        if "peak_day_date" in gh:
+            s = re.sub(r'(id="gh-peak-date"[^>]*>)[0-9-]+(</text>)', rf"\g<1>{gh['peak_day_date']}\g<2>", s)
+        return s
+
     hero_changed = patch_file("assets/hero-terminal.svg", upd_hero)
     patch_file("assets/capabilities.svg", upd_cap)
+    gh_hud_changed = patch_file("assets/github-hud.svg", upd_gh_hud)
     lc_changed = patch_file("assets/leetcode-hud.svg", upd_lc)
     patch_file("assets/system-log.svg", upd_log)
 
@@ -221,6 +268,8 @@ def main():
         s = upd_readme(s)
         if hero_changed:
             s = re.sub(r"(hero-terminal\.svg\?v=)(\d+)", lambda m: f"{m.group(1)}{int(m.group(2)) + 1}", s)
+        if gh_hud_changed:
+            s = re.sub(r"(github-hud\.svg\?v=)(\d+)", lambda m: f"{m.group(1)}{int(m.group(2)) + 1}", s)
         if lc_changed:
             s = re.sub(r"(leetcode-hud\.svg\?v=)(\d+)", lambda m: f"{m.group(1)}{int(m.group(2)) + 1}", s)
         return s
