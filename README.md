@@ -36,8 +36,8 @@
 ⠀⠀⠀⠀⠀⠀⠀⡀⠄⢂⠡⠡⠁⢕⡕⣳⡣⣗⡵⣕⡦⣧⢷⡽⢊⢐⢀⠂⠅⠡⢁⢂⢐⠠⢁⠂⡡⠨⠈⠄ │ . Email: ................. pushkarkataria07@gmail.com
 ⠀⠀⠀⠀⠠⠐⡐⠠⠨⢀⠂⢅⠡⢱⢽⡰⣫⡷⣝⣗⡿⣽⠋⡂⢂⢐⠠⠨⠈⠌⡀⡂⡐⢐⠐⡐⠠⠨⢈⠐ │ .
 ⢐⠐⠠⡁⠅⠡⠠⠡⠨⠐⠨⢐⠐⠨⡿⣯⣞⣿⣷⢯⠛⡀⡂⢂⠡⠐⠠⠡⠨⢐⢀⢂⢐⠐⡐⠠⠡⠨⠐⡈ │ - Telemetry ─────────────────────────────────────────
-⠐⡈⡐⡀⢊⠨⠠⠡⠈⠌⠨⠐⠨⢀⠙⡷⣿⣽⠈⠄⢂⢂⢐⠐⠠⢁⠅⠌⡐⠠⠂⡐⡀⡂⢂⠡⠨⠠⢁⠐ │ . GitHub Repos: .......... 8 public (879 contribs/yr)
-⢐⠐⡀⡂⠡⠐⡈⠄⠅⠡⠁⠅⡁⡂⢂⠌⣻⠕⢈⠐⡐⡀⠂⠌⠨⢀⠂⠡⠠⠡⠈⢄⠐⡀⡂⢂⠡⢈⢐⠈ │ . LeetCode Solved: .............. 93 (59E / 30M / 4H)
+⠐⡈⡐⡀⢊⠨⠠⠡⠈⠌⠨⠐⠨⢀⠙⡷⣿⣽⠈⠄⢂⢂⢐⠐⠠⢁⠅⠌⡐⠠⠂⡐⡀⡂⢂⠡⠨⠠⢁⠐ │ . GitHub Repos: .......... 8 public (885 contribs/yr)
+⢐⠐⡀⡂⠡⠐⡈⠄⠅⠡⠁⠅⡁⡂⢂⠌⣻⠕⢈⠐⡐⡀⠂⠌⠨⢀⠂⠡⠠⠡⠈⢄⠐⡀⡂⢂⠡⢈⢐⠈ │ . LeetCode Solved: .............. 94 (60E / 30M / 4H)
 ```
 
 <pre><b>pushkar@matrix:~$</b> ls -lh ~/projects/</pre>
@@ -47,7 +47,7 @@
 | <img src="https://raw.githubusercontent.com/Pushkar07-cloud/ExamShelf/main/assets/examshelf-favicon.svg" width="16" height="16" valign="middle" alt="ExamShelf" /> **`ExamShelf`** | `React 19` `Vite` `Python` | 1,740 YMCA B.Tech PYQs, offline PWA | [`[SRC]`](https://github.com/Pushkar07-cloud/ExamShelf) · [`[LIVE]`](https://ymca-pyq.pages.dev/) |
 | **`AI-Vision-Smart-Dustbin`** | `Edge Impulse` `ESP32-CAM` `PyTorch` | Standalone waste sorter + CV dashboard | [`[SRC]`](https://github.com/Pushkar07-cloud/AI-Vision-Smart-Dustbin) |
 | **`StockXit-WebApp`** | `React` `TypeScript` `Tailwind` | B2B inventory lifecycle marketplace | [`[SRC]`](https://github.com/Pushkar07-cloud/StockXit-WebApp) · [`[LIVE]`](https://stockxit.vercel.app) |
-| **`DSA-CPP`** | `C++` `LeetHub` | 93 LeetCode &amp; CodeChef solutions (784 commits) | [`[SRC]`](https://github.com/Pushkar07-cloud/DSA-CPP) · [`[LC]`](https://leetcode.com/u/Pushkar-DSA/) |
+| **`DSA-CPP`** | `C++` `LeetHub` | 94 LeetCode &amp; CodeChef solutions (787 commits) | [`[SRC]`](https://github.com/Pushkar07-cloud/DSA-CPP) · [`[LC]`](https://leetcode.com/u/Pushkar-DSA/) |
 | **`Ethiccraft-Quiz`** | `React` `Firebase` `Firestore` | Real-time multiplayer quiz platform | [`[SRC]`](https://github.com/Pushkar07-cloud/Ethiccraft-Quiz) · [`[V4]`](https://sankalp-quizv4.web.app) · [`[V3]`](https://ethiccraft-quiz-v3.web.app) |
 | **`RailETA`** | `React` `TypeScript` `Vite` | Indian Railways ETA &amp; route timeline UI | [`[SRC]`](https://github.com/Pushkar07-cloud/RailETA) · [`[LIVE]`](https://techtrack-prototype.vercel.app) |
 
