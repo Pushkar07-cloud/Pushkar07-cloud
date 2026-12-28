@@ -70,6 +70,16 @@
 <br/>
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" width="100%" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
   <a href="https://github.com/Pushkar07-cloud">
     <img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=Pushkar07-cloud&background=0D1117&border=238636&stroke=238636&ring=3FB950&fire=3FB950&currStreakNum=3FB950&sideNums=E6EDF3&currStreakLabel=7EE787&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak" />
   </a>
