@@ -19,7 +19,7 @@
 ```yaml
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ root@pushkar // info ────────────────────────────────────
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡠⠤⠒⠂⠤⠤⠤⡀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . OS: ......................................... macOS
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠔⠉⠁⠀⠀⠀⠀⠐⠤⡀⠀⠀⠉⢢⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Uptime: ................ 2 years, 3 months, 10 days
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠔⠉⠁⠀⠀⠀⠀⠐⠤⡀⠀⠀⠉⢢⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Uptime: ................ 2 years, 3 months, 11 days
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡔⠁⢀⡠⣀⢀⡀⡀⡀⠤⡈⡈⠀⠊⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Role: .................. Aspiring Software Engineer
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⢃⣼⢾⣻⣾⣿⣿⣾⣾⣞⣮⡮⣖⣔⢔⠀⠣⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . University: ........... J.C. Bose Univ., YMCA ('28)
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠓⢪⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣺⢧⡣⠀⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ │ . Degree: ...................... B.Tech Robotics & AI
@@ -81,7 +81,7 @@
 
 <div align="center">
   <a href="https://github.com/Pushkar07-cloud">
-    <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/github-hud.svg?v=6" alt="GitHub Stats" />
+    <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/github-hud.svg?v=7" alt="GitHub Stats" />
   </a>
   <a href="https://leetcode.com/u/Pushkar-DSA/">
     <img height="168" src="https://raw.githubusercontent.com/Pushkar07-cloud/Pushkar07-cloud/main/assets/leetcode-hud.svg?v=5" alt="LeetCode Stats" />
